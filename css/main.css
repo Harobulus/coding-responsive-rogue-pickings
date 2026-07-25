@@ -190,3 +190,71 @@ footer span {
 	/* font-size: 14px; */
 	font-size: 0.875rem;
 }
+
+@media all and (min-width: 768px) {
+    /* Tablet styles here */
+
+.bottom-section .content-wrapper {
+	justify-content: space-evenly;
+}
+
+.section-one {
+	/* width: 90%; */ /*solution 100%*/
+	width: 30%;
+}
+
+.section-two {
+	/* width: 42%; */ /*solution 100%*/
+	border-left: 5px solid #EEE;
+	border-right: 5px solid #EEE;
+	border-top: none;
+	border-bottom: none;
+	padding: 0 30px;
+	width: 40%;
+}
+
+.section-three {
+	/* width: 29%; */ /*solution 100%*/
+	width: 30%;
+	padding: 0 10px;
+}
+
+
+}
+ 
+@media all and (min-width: 1200px) {
+    /* Desktop styles here */
+
+body {
+	font-size: 1em;
+}
+
+header .content-wrapper {
+	justify-content: space-between;
+  	align-items: center;
+  	padding: 10px 0;
+}
+
+header h1 {
+	/* float: left; */
+	width: 25%;
+	padding: 0;
+	border-bottom: none;
+	text-align: left;
+}
+
+header nav {
+	/* float: right; */
+	padding: 20px 0;
+	width: 21%;
+}
+
+header nav ul {
+	display: flex;
+	justify-content: space-between;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+}
